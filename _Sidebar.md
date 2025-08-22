@@ -109,8 +109,6 @@ Found something missing or unclear? Help improve the wiki:
 - Covers all HG Engine Editor features
 - Includes development and troubleshooting guides
 
-**Last Updated**: December 2024
-
 ---
 
-**Need help?** Start with the [FAQ](FAQ.md) or check the [Troubleshooting Guide](Troubleshooting.md). For technical details, see the [Development Guide](Development.md).
+**Need help?** Start with the [FAQ](https://github.com/DameNavarro/HGEngineGUI/wiki/FAQ) or check the [Troubleshooting Guide](https://github.com/DameNavarro/HGEngineGUI/wiki/Troubleshooting). For technical details, see the [Development Guide](https://github.com/DameNavarro/HGEngineGUI/wiki/Development).
