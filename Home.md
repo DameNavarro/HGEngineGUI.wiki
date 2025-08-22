@@ -1,10 +1,10 @@
-# HGEngineGUI Wiki
+# HG Engine Editor Wiki
 
-Welcome to the comprehensive wiki for **HGEngineGUI** - a modern Windows application for editing Pokemon ROM data in HG Engine projects.
+Welcome to the comprehensive wiki for **HG Engine Editor** - a modern Windows application for editing Pokemon ROM data in HG Engine projects.
 
 ## 🚀 Project Overview
 
-HGEngineGUI is a sophisticated GUI editor designed specifically for the HG Engine project, which is a decompilation and enhancement of Pokemon HeartGold and SoulSilver games. This application provides Pokemon ROM hackers and developers with an intuitive, user-friendly interface for editing complex game data without manually modifying assembly files.
+HG Engine Editor is a sophisticated GUI editor designed specifically for the HG Engine project, which is a decompilation and enhancement of Pokemon HeartGold and SoulSilver games. This application provides Pokemon ROM hackers and developers with an intuitive, user-friendly interface for editing complex game data without manually modifying assembly files.
 
 ### Key Features
 
@@ -55,7 +55,7 @@ The application is built using modern technologies:
 
 ## 🔄 Workflow Integration
 
-HGEngineGUI integrates seamlessly into the HG Engine development workflow:
+HG Engine Editor integrates seamlessly into the HG Engine development workflow:
 
 1. **Project Setup**: Point to your HG Engine root folder
 2. **Data Loading**: Automatic parsing of assembly data files
@@ -77,7 +77,7 @@ This project welcomes contributions! Whether you're fixing bugs, adding features
 
 ## 📄 License
 
-HGEngineGUI is released under the MIT License, allowing free use, modification, and distribution for both personal and commercial purposes.
+HG Engine Editor is released under the MIT License, allowing free use, modification, and distribution for both personal and commercial purposes.
 
 ---
 
