@@ -1,10 +1,10 @@
 # Data Mapping and Technical Reference
 
-This comprehensive technical reference explains how HGEngineGUI maps Pokemon and trainer data to HG Engine project files, including file structures, parsing logic, and data relationships.
+This comprehensive technical reference explains how HG Engine Editor maps Pokemon and trainer data to HG Engine project files, including file structures, parsing logic, and data relationships.
 
 ## 📁 Project Structure Overview
 
-HGEngineGUI is designed to work with HG Engine projects, which follow a specific directory structure and file organization. Understanding this structure is crucial for effective use of the GUI.
+HG Engine Editor is designed to work with HG Engine projects, which follow a specific directory structure and file organization. Understanding this structure is crucial for effective use of the GUI.
 
 ### Required Directory Structure
 
@@ -98,7 +98,7 @@ TUTOR_002: MOVE_THUNDER_PUNCH 10
 #define SPECIES_NONE 0
 ```
 
-**HGEngineGUI Usage**:
+**HG Engine Editor Usage**:
 - Parsed to populate species dropdown lists
 - Used for species ID to name mapping
 - Validates species references in other files
@@ -228,7 +228,7 @@ TM003: MOVE_WATER_PULSE
 **Compatibility Logic**:
 - Each TM/HM line defines the move it teaches
 - Species compatibility is managed separately through data structures
-- HGEngineGUI parses the header list and manages compatibility matrices
+- HG Engine Editor parses the header list and manages compatibility matrices
 
 ### Move Tutor Data (`armips/data/tutordata.txt`)
 
@@ -415,7 +415,7 @@ endparty
 
 ### Regex Patterns Used
 
-HGEngineGUI uses sophisticated regex patterns to parse various data formats:
+HG Engine Editor uses sophisticated regex patterns to parse various data formats:
 
 ```csharp
 // Define constants
@@ -495,4 +495,4 @@ private static readonly Regex EvolutionRegex = new(
 - **Encoding**: UTF-8 encoding required
 - **Line Endings**: Consistent line ending format
 
-This technical reference provides the foundation for understanding how HGEngineGUI interacts with HG Engine project data. Understanding these data mappings and relationships is essential for effective ROM hacking and data editing.
+This technical reference provides the foundation for understanding how HG Engine Editor interacts with HG Engine project data. Understanding these data mappings and relationships is essential for effective ROM hacking and data editing.
