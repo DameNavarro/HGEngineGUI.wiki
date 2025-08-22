@@ -1,13 +1,13 @@
-# Getting Started with HGEngineGUI
+# Getting Started with HG Engine Editor
 
-This guide will walk you through installing, setting up, and starting to use HGEngineGUI for your Pokemon ROM hacking projects.
+This guide will walk you through installing, setting up, and starting to use HG Engine Editor for your Pokemon ROM hacking projects.
 
 ## 📥 Installation
 
 ### Option 1: MSIX Package (Recommended)
 
 1. **Download the Release**
-   - Visit the [GitHub Releases](https://github.com/your-repo/HGEngineGUI/releases) page
+   - Visit the [GitHub Releases](https://github.com/your-repo/HG Engine Editor/releases) page
    - Download the latest `.msix` or `.msixbundle` file
    - Also download the accompanying `.cer` certificate file
 
@@ -41,9 +41,9 @@ If you prefer to build from source or need development access:
 
 2. **Clone and Build**
    ```bash
-   git clone https://github.com/your-repo/HGEngineGUI.git
-   cd HGEngineGUI
-   open HGEngineGUI.sln
+   git clone https://github.com/your-repo/HG Engine Editor.git
+   cd HG Engine Editor
+   open HG Engine Editor.sln
    ```
    - Set your configuration (Debug/Release, x86/x64/ARM64)
    - Build the solution
@@ -51,9 +51,9 @@ If you prefer to build from source or need development access:
 
 ## 🎯 Project Setup
 
-### 1. Launch HGEngineGUI
+### 1. Launch HG Engine Editor
 
-- Open HGEngineGUI from your Start Menu or desktop shortcut
+- Open HG Engine Editor from your Start Menu or desktop shortcut
 - The application will start on the **Project** page
 
 ### 2. Select Your HG Engine Project
@@ -68,7 +68,7 @@ If you prefer to build from source or need development access:
 
 ### 3. Verify Project Detection
 
-After selecting your project folder, HGEngineGUI will:
+After selecting your project folder, HG Engine Editor will:
 
 - ✅ Display the project path in the status bar
 - ✅ Show the number of detected Pokemon species
@@ -77,7 +77,7 @@ After selecting your project folder, HGEngineGUI will:
 
 ## 🗂️ Understanding Project Structure
 
-HGEngineGUI expects your HG Engine project to follow this structure:
+HG Engine Editor expects your HG Engine project to follow this structure:
 
 ```
 Your-Project-Root/
@@ -143,7 +143,7 @@ Your-Project-Root/
 
 ## ⚡ File Monitoring
 
-HGEngineGUI automatically monitors your project files for external changes:
+HG Engine Editor automatically monitors your project files for external changes:
 
 - **Detection**: Changes to files in `armips/data` are detected in real-time
 - **Notification**: You'll see a dialog asking if you want to reload data
@@ -158,7 +158,7 @@ HGEngineGUI automatically monitors your project files for external changes:
 
 ### Settings and Preferences
 
-Currently, HGEngineGUI uses sensible defaults for all operations. Future versions may include:
+Currently, HG Engine Editor uses sensible defaults for all operations. Future versions may include:
 - Custom file path mappings
 - UI theme preferences
 - Auto-save intervals
@@ -183,7 +183,7 @@ Currently, HGEngineGUI uses sensible defaults for all operations. Future version
 
 ## 📚 Next Steps
 
-Now that you have HGEngineGUI set up, explore these sections:
+Now that you have HG Engine Editor set up, explore these sections:
 
 - **[User Interface Guide](User-Interface.md)** - Learn about all UI elements
 - **[Species Editing](Species-Editing.md)** - Master Pokemon data editing
@@ -197,7 +197,7 @@ If you encounter issues:
 1. Check the **[Troubleshooting](Troubleshooting.md)** section
 2. Look through the **[FAQ](FAQ.md)**
 3. Include your crash logs (found in app LocalState) when reporting issues
-4. Provide your Windows version and HGEngineGUI version number
+4. Provide your Windows version and HG Engine Editor version number
 
 ---
 
