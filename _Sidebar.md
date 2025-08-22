@@ -1,31 +1,31 @@
-# HGEngineGUI Wiki Navigation
+# HG Engine Editor Wiki Navigation
 
 ## 📚 Documentation Overview
 
-Welcome to the comprehensive HGEngineGUI documentation! This wiki covers everything you need to know about using, developing, and contributing to HGEngineGUI.
+Welcome to the comprehensive HG Engine Editor documentation! This wiki covers everything you need to know about using, developing, and contributing to HG Engine Editor.
 
 ## 🚀 Quick Start
 
-**New to HGEngineGUI? Start here:**
+**New to HG Engine Editor? Start here:**
 
-1. **[Home](Home.md)** - Project overview and features
-2. **[Getting Started](Getting-Started.md)** - Installation and setup guide
-3. **[User Interface Guide](User-Interface.md)** - Learn the interface
-4. **[FAQ](FAQ.md)** - Quick answers to common questions
+1. **[Home](https://github.com/DameNavarro/HGEngineGUI/wiki)** - Project overview and features
+2. **[Getting Started](https://github.com/DameNavarro/HGEngineGUI/wiki/Getting-Started)** - Installation and setup guide
+3. **[User Interface Guide](https://github.com/DameNavarro/HGEngineGUI/wiki/User-Interface)** - Learn the interface
+4. **[FAQ](https://github.com/DameNavarro/HGEngineGUI/wiki/FAQ)** - Quick answers to common questions
 
 ## 🎮 User Guides
 
-**Learn to use HGEngineGUI effectively:**
+**Learn to use HG Engine Editor effectively:**
 
 ### Pokemon Editing
-- **[Species Editing Guide](Species-Editing.md)** - Complete Pokemon data editing
+- **[Species Editing Guide](https://github.com/DameNavarro/HGEngineGUI/wiki/Species-Editing)** - Complete Pokemon data editing
   - Overview tab - Basic stats, types, abilities
   - TM/HM tab - Technical Machine compatibility
   - Tutor Moves tab - Move tutor configuration
   - Level-up, Evolutions, Egg Moves - Data summaries
 
 ### Trainer Editing
-- **[Trainer Editing Guide](Trainer-Editing.md)** - Trainer party management
+- **[Trainer Editing Guide](https://github.com/DameNavarro/HGEngineGUI/wiki/Trainer-Editing)** - Trainer party management
   - Trainer configuration and AI flags
   - Pokemon party editing
   - Battle types and advanced settings
@@ -35,14 +35,14 @@ Welcome to the comprehensive HGEngineGUI documentation! This wiki covers everyth
 **For advanced users and developers:**
 
 ### Technical Details
-- **[Data Mapping](Data-Mapping.md)** - File structures and parsing
+- **[Data Mapping](https://github.com/DameNavarro/HGEngineGUI/wiki/Data-Mapping)** - File structures and parsing
   - Assembly file formats (.s files)
   - C file formats (.c files)
   - Text file formats (.txt files)
   - Data relationships and dependencies
 
 ### Development
-- **[Development Guide](Development.md)** - Building and contributing
+- **[Development Guide](https://github.com/DameNavarro/HGEngineGUI/wiki/Development)** - Building and contributing
   - Building from source
   - Project architecture
   - Extending functionality
@@ -52,7 +52,7 @@ Welcome to the comprehensive HGEngineGUI documentation! This wiki covers everyth
 
 **When things go wrong:**
 
-- **[Troubleshooting Guide](Troubleshooting.md)** - Common issues and solutions
+- **[Troubleshooting Guide](https://github.com/DameNavarro/HGEngineGUI/wiki/Troubleshooting)** - Common issues and solutions
   - Installation problems
   - Data loading errors
   - Performance issues
@@ -77,17 +77,17 @@ Welcome to the comprehensive HGEngineGUI documentation! This wiki covers everyth
 
 | Topic | Guide | Purpose |
 |-------|-------|---------|
-| Installation | [Getting Started](Getting-Started.md) | Set up HGEngineGUI |
-| Pokemon Stats | [Species Editing](Species-Editing.md) | Edit Pokemon data |
-| Trainer Teams | [Trainer Editing](Trainer-Editing.md) | Configure trainers |
-| Error Help | [Troubleshooting](Troubleshooting.md) | Solve problems |
-| Common Questions | [FAQ](FAQ.md) | Quick answers |
+| Installation | [Getting Started](https://github.com/DameNavarro/HGEngineGUI/wiki/Getting-Started) | Set up HG Engine Editor |
+| Pokemon Stats | [Species Editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Species-Editing) | Edit Pokemon data |
+| Trainer Teams | [Trainer Editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Trainer-Editing) | Configure trainers |
+| Error Help | [Troubleshooting](https://github.com/DameNavarro/HGEngineGUI/wiki/Troubleshooting) | Solve problems |
+| Common Questions | [FAQ](https://github.com/DameNavarro/HGEngineGUI/wiki/FAQ) | Quick answers |
 
 ## 📖 Documentation Philosophy
 
 This wiki is designed to be:
 
-- **Comprehensive** - Cover all aspects of HGEngineGUI
+- **Comprehensive** - Cover all aspects of HG Engine Editor
 - **User-Friendly** - Clear explanations for all skill levels
 - **Up-to-Date** - Reflect current features and capabilities
 - **Practical** - Focus on real-world usage scenarios
@@ -106,7 +106,7 @@ Found something missing or unclear? Help improve the wiki:
 
 **Current Documentation Version**: 1.0.0
 - Initial comprehensive wiki release
-- Covers all HGEngineGUI features
+- Covers all HG Engine Editor features
 - Includes development and troubleshooting guides
 
 **Last Updated**: December 2024
