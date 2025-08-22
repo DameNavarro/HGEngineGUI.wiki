@@ -1,6 +1,6 @@
 # Development Guide
 
-This comprehensive guide covers building HGEngineGUI from source, contributing to the project, and extending its functionality. Whether you're fixing bugs, adding features, or customizing the application, this guide provides the information you need.
+This comprehensive guide covers building HG Engine Editor from source, contributing to the project, and extending its functionality. Whether you're fixing bugs, adding features, or customizing the application, this guide provides the information you need.
 
 ## 🏗️ Building from Source
 
@@ -33,16 +33,16 @@ Install these workloads in Visual Studio 2022:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-repo/HGEngineGUI.git
-cd HGEngineGUI
+git clone https://github.com/your-repo/HG Engine Editor.git
+cd HG Engine Editor
 
 # Open the solution
-start HGEngineGUI.sln
+start HG Engine Editor.sln
 ```
 
 ### Build Configurations
 
-HGEngineGUI supports multiple target platforms:
+HG Engine Editor supports multiple target platforms:
 
 - **x86**: 32-bit Windows applications
 - **x64**: 64-bit Windows applications
@@ -50,7 +50,7 @@ HGEngineGUI supports multiple target platforms:
 
 #### Build Process
 
-1. **Open Solution**: Double-click `HGEngineGUI.sln`
+1. **Open Solution**: Double-click `HG Engine Editor.sln`
 2. **Select Configuration**:
    - Debug: Development builds with debugging symbols
    - Release: Optimized production builds
@@ -75,7 +75,7 @@ For distribution:
 For development and testing:
 
 1. **Install Windows App SDK Runtime**
-2. **Set as Startup Project**: Right-click HGEngineGUI project
+2. **Set as Startup Project**: Right-click HG Engine Editor project
 3. **Run**: F5 or Debug → Start Debugging
 
 ## 🏛️ Project Architecture
@@ -83,8 +83,8 @@ For development and testing:
 ### Solution Structure
 
 ```
-HGEngineGUI/
-├── HGEngineGUI/              # Main application project
+HG Engine Editor/
+├── HG Engine Editor/              # Main application project
 │   ├── App.xaml/cs          # Application entry point
 │   ├── MainWindow.xaml/cs   # Main window and navigation
 │   ├── Pages/               # UI pages
@@ -100,7 +100,7 @@ HGEngineGUI/
 │   │   └── ChangeLog.cs     # Change tracking
 │   ├── Properties/          # Application properties
 │   └── Assets/              # Application assets
-├── HGEngineGUI.Package/     # Packaging project
+├── HG Engine Editor.Package/     # Packaging project
 └── docs/                   # Documentation
 ```
 
@@ -125,7 +125,7 @@ HGEngineGUI/
 
 ### MVVM Architecture
 
-HGEngineGUI uses the **CommunityToolkit.Mvvm** library for clean separation of concerns:
+HG Engine Editor uses the **CommunityToolkit.Mvvm** library for clean separation of concerns:
 
 - **Models**: Data structures representing Pokemon, trainers, etc.
 - **ViewModels**: UI logic and data binding
@@ -265,7 +265,7 @@ public class DataParsingTests
 1. **Configure Package**:
    ```xml
    <!-- In Package.appxmanifest -->
-   <Identity Name="HGEngineGUI"
+   <Identity Name="HG Engine Editor"
              Publisher="CN=YourPublisher"
              Version="1.0.0.0" />
    ```
@@ -318,6 +318,13 @@ public class DataParsingTests
 - **Documentation**: Update docs for significant changes
 - **Breaking Changes**: Clearly marked and explained
 
+### Code Review Process
+
+- **Automated Checks**: CI/CD pipeline runs tests and builds
+- **Peer Review**: At least one maintainer review required
+- **Testing**: Manual testing of significant changes
+- **Approval**: Maintainers approve and merge
+
 ## 🔧 Debugging
 
 ### Common Debugging Techniques
@@ -368,7 +375,7 @@ catch (Exception ex)
 2. **Attach Debugger**:
    - Debug → Attach to Process
    - Select remote connection
-   - Choose HGEngineGUI process
+   - Choose HG Engine Editor process
 
 ## 🚀 Future Development
 
@@ -428,4 +435,4 @@ Areas needing contribution:
 
 ---
 
-**Happy developing!** 🎮 This guide should provide everything you need to contribute to HGEngineGUI and extend its capabilities for the ROM hacking community.
+**Happy developing!** 🎮 This guide should provide everything you need to contribute to HG Engine Editor and extend its capabilities for the ROM hacking community.
