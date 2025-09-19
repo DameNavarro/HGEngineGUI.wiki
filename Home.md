@@ -17,7 +17,7 @@ Modern Windows app for editing HG Engine projects. Fast, safe, and focused on re
 ## ✅ Requirements
 
 - Windows 10 2004 (19041) or newer
-- An HG Engine project (with `armips/`, `data/`, `include/`)
+- [HG-Engine](https://github.com/BluRosie/hg-engine) (with `armips/`, `data/`, `include/`)
 
 ## 📚 Read next
 
