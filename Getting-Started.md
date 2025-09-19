@@ -10,21 +10,28 @@ Concise setup for installing, opening a project, and making your first edits.
   2) Install certificate to Trusted People (and Trusted Root if needed)
   3) Double‑click the package to install
 
+Prerequisites:
+- Windows 10 version 2004 (19041)+
+- An HG Engine project with `armips/`, `data/`, `include/`
+
 Build from source (optional): Visual Studio 2022, .NET 8, WinAppSDK workloads. Or CLI:
 ```powershell
-dotnet build HGEngineGUI\HGEngineGUI.csproj -c Debug -p:Platform=x64 -r win-x64
+ dotnet build HGEngineGUI\HGEngineGUI.csproj -c Debug -p:Platform=x64 -r win-x64
 ```
 
 ## Open your project
 
 1) Launch the app → Project page
 2) Pick Folder → select your HG Engine root (contains `armips/`, `data/`, `include/`)
-3) Status bar shows species count; navigation becomes enabled; file watcher starts
+3) Verify detection:
+   - Status bar shows project path and species count
+   - Species/Trainers/Moves/Encounters/Items/Config become enabled
+   - File watcher starts (you’ll get reload prompts on external changes)
 
 Project layout reference:
 ```
 armips/ data: mondata.s, levelupdata.s, evodata.s, eggmoves.s, tmlearnset.txt,
-              tutordata.txt, encounters.s, headbutt.s, trainers/trainers.s
+             tutordata.txt, encounters.s, headbutt.s, trainers/trainers.s
 armips/asm/custom: mart_items.s (optional addon)
 data/: BaseExperienceTable.c, HiddenAbilityTable.c, itemdata/itemdata.c
 include/: config.h, constants/{species.h,moves.h,abilities.h,item.h,trainerclass.h}, battle.h
@@ -44,6 +51,12 @@ include/: config.h, constants/{species.h,moves.h,abilities.h,item.h,trainerclass
 
 - Ctrl+S saves on editor pages
 - App prompts to reload when external changes are detected
+- Preview shows exact diffs; backups (.bak) are automatic
+
+## Updates & uninstall
+
+- Updating: install the newer `.msix` over the existing install
+- Uninstall: Settings → Apps → HGEngineGUI → Uninstall
 
 ## If something’s off
 
