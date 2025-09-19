@@ -2,9 +2,11 @@
 
 Concise setup for installing, opening a project, and making your first edits.
 
+Download the latest version from [here](https://github.com/DameNavarro/HGEngineGUI/releases). (Download the .rar)
+
 ## Install
 
-- Recommended: run provided installer (`install.bat`) if available.
+- **Recommended:** run provided installer (`install.bat`) if available.
 - Manual:
   1) Download .msix or .msixbundle (and .cer if provided)
   2) Install certificate to Trusted People (and Trusted Root if needed)
@@ -12,9 +14,9 @@ Concise setup for installing, opening a project, and making your first edits.
 
 Prerequisites:
 - Windows 10 version 2004 (19041)+
-- An HG Engine project with `armips/`, `data/`, `include/`
+- [HG Engine](https://github.com/BluRosie/hg-engine) with `armips/`, `data/`, `include/`
 
-Build from source (optional): Visual Studio 2022, .NET 8, WinAppSDK workloads. Or CLI:
+**Build from source** (optional): Visual Studio 2022, .NET 8, WinAppSDK workloads. Or CLI:
 ```powershell
  dotnet build HGEngineGUI\HGEngineGUI.csproj -c Debug -p:Platform=x64 -r win-x64
 ```
