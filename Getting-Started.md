@@ -1,204 +1,52 @@
-# Getting Started with HG Engine Editor
+# Getting Started
 
-This guide will walk you through installing, setting up, and starting to use HG Engine Editor for your Pokemon ROM hacking projects.
+Concise setup for installing, opening a project, and making your first edits.
 
-## 📥 Installation
+## Install
 
-### Option 1: MSIX Package (Recommended)
+- Recommended: run provided installer (`install.bat`) if available.
+- Manual:
+  1) Download .msix or .msixbundle (and .cer if provided)
+  2) Install certificate to Trusted People (and Trusted Root if needed)
+  3) Double‑click the package to install
 
-1. **Download the Release**
-   - Visit the [GitHub Releases](https://github.com/your-repo/HG Engine Editor/releases) page
-   - Download the latest `.msix` or `.msixbundle` file
-   - Also download the accompanying `.cer` certificate file
-
-2. **Install the Certificate**
-   - Double-click the `.cer` file
-   - Click "Install Certificate"
-   - Choose "Local Machine" and click "Next"
-   - Select "Place all certificates in the following store"
-   - Browse to "Trusted People" and click "OK"
-   - Repeat the process for "Trusted Root Certification Authorities" store if required
-
-3. **Install the Application**
-   - Double-click the `.msix` or `.msixbundle` file
-   - Follow the installation prompts
-   - The app will be installed and appear in your Start Menu
-
-4. **Alternative Installation Script**
-   - If provided, run the included `install.ps1` or `install.bat` script
-   - This will automatically handle certificate installation and app deployment
-
-### Option 2: Build from Source
-
-If you prefer to build from source or need development access:
-
-1. **Prerequisites**
-   - Windows 10 version 2004 (19041) or newer
-   - Visual Studio 2022 with:
-     - .NET 8 SDK
-     - UWP/WinAppSDK workloads
-     - MSVC v143 build tools
-
-2. **Clone and Build**
-   ```bash
-   git clone https://github.com/your-repo/HG Engine Editor.git
-   cd HG Engine Editor
-   open HG Engine Editor.sln
-   ```
-   - Set your configuration (Debug/Release, x86/x64/ARM64)
-   - Build the solution
-   - Run or deploy the application
-
-## 🎯 Project Setup
-
-### 1. Launch HG Engine Editor
-
-- Open HG Engine Editor from your Start Menu or desktop shortcut
-- The application will start on the **Project** page
-
-### 2. Select Your HG Engine Project
-
-- Click the **"Pick Folder"** button on the Project page
-- Navigate to and select your HG Engine root directory
-- The root folder should contain:
-  - `armips/` - Assembly data files
-  - `data/` - Game data files
-  - `include/` - Header files
-  - Other project-specific directories
-
-### 3. Verify Project Detection
-
-After selecting your project folder, HG Engine Editor will:
-
-- ✅ Display the project path in the status bar
-- ✅ Show the number of detected Pokemon species
-- ✅ Enable the Species and Trainers navigation buttons
-- ✅ Start monitoring the `armips/data` folder for changes
-
-## 🗂️ Understanding Project Structure
-
-HG Engine Editor expects your HG Engine project to follow this structure:
-
-```
-Your-Project-Root/
-├── armips/
-│   ├── data/
-│   │   ├── mondata.s          # Pokemon species data
-│   │   ├── levelupdata.s      # Level-up moves
-│   │   ├── evodata.s          # Evolution data
-│   │   ├── eggmoves.s         # Egg moves
-│   │   ├── tmlearnset.txt     # TM/HM compatibility
-│   │   ├── tutordata.txt      # Move tutor data
-│   │   └── trainers/
-│   │       └── trainers.s     # Trainer data
-│   └── include/
-│       └── constants.s        # Assembly constants
-├── data/
-│   ├── BaseExperienceTable.c  # Base experience values
-│   └── HiddenAbilityTable.c   # Hidden abilities
-├── include/
-│   ├── constants/
-│   │   ├── species.h          # Pokemon species definitions
-│   │   ├── moves.h            # Move definitions
-│   │   ├── abilities.h        # Ability definitions
-│   │   ├── item.h             # Item definitions
-│   │   ├── trainerclass.h     # Trainer class definitions
-│   │   └── *.h                # Other header files
-│   └── battle.h               # Battle-related constants
-└── ... (other project files)
+Build from source (optional): Visual Studio 2022, .NET 8, WinAppSDK workloads. Or CLI:
+```powershell
+dotnet build HGEngineGUI\HGEngineGUI.csproj -c Debug -p:Platform=x64 -r win-x64
 ```
 
-## 🚀 First-Time Usage
+## Open your project
 
-### Editing Pokemon Data
+1) Launch the app → Project page
+2) Pick Folder → select your HG Engine root (contains `armips/`, `data/`, `include/`)
+3) Status bar shows species count; navigation becomes enabled; file watcher starts
 
-1. **Navigate to Species**
-   - Click the **"Species"** button in the navigation pane
-   - Browse or search for a Pokemon species
-   - Click on a species to open the detail editor
+Project layout reference:
+```
+armips/ data: mondata.s, levelupdata.s, evodata.s, eggmoves.s, tmlearnset.txt,
+              tutordata.txt, encounters.s, headbutt.s, trainers/trainers.s
+armips/asm/custom: mart_items.s (optional addon)
+data/: BaseExperienceTable.c, HiddenAbilityTable.c, itemdata/itemdata.c
+include/: config.h, constants/{species.h,moves.h,abilities.h,item.h,trainerclass.h}, battle.h
+```
 
-2. **Make Your First Edit**
-   - Go to the **"Overview"** tab
-   - Try changing a Pokemon's base stats (HP, Attack, etc.)
-   - Click **"Preview"** to see the changes
-   - Review the file modifications in the preview dialog
-   - Click **"Save"** to apply the changes
+## First edits
 
-3. **Explore Other Features**
-   - Check the **"TM/HM"** tab for move compatibility
-   - Visit the **"Tutor Moves"** tab for move tutor settings
-   - View **"Level-up"**, **"Evolutions"**, and **"Egg Moves"** sections
+- Species: Overview → change stats/types/abilities/etc. → Preview → Save
+- TM/HM, Tutor: search/select → Preview → Save
+- Trainers: select trainer → edit party (moves, IVs/EVs, items, nature, form, shiny lock, PP, nickname) → Preview → Save
+- Moves: edit move core fields in `Moves` page → Preview → Save
+- Encounters: pick route → edit grass/water/fishing, rates and probabilities → Preview → Save
+- Items: adjust price; if `mart_items.s` exists, edit shops or General Poké Mart table → Preview → Save
+- Config: toggle features (Fairy Type, Level Cap) → Preview → Save to `include/config.h`
 
-### Editing Trainer Data
+## Tips
 
-1. **Navigate to Trainers**
-   - Click the **"Trainers"** button in the navigation pane
-   - The list shows all trainers with their class and party size
+- Ctrl+S saves on editor pages
+- App prompts to reload when external changes are detected
 
-2. **Edit a Trainer**
-   - Select a trainer from the list
-   - Modify trainer details, class, AI flags, items, etc.
-   - Edit individual Pokemon in their party
-   - Use **"Preview"** and **"Save"** to apply changes
+## If something’s off
 
-## ⚡ File Monitoring
-
-HG Engine Editor automatically monitors your project files for external changes:
-
-- **Detection**: Changes to files in `armips/data` are detected in real-time
-- **Notification**: You'll see a dialog asking if you want to reload data
-- **Choice**: You can reload to get the latest changes or ignore them
-- **Safety**: Your unsaved edits are preserved when reloading
-
-## 🔧 Configuration
-
-### Keyboard Shortcuts
-
-- `Ctrl+S` - Save changes in editor pages
-
-### Settings and Preferences
-
-Currently, HG Engine Editor uses sensible defaults for all operations. Future versions may include:
-- Custom file path mappings
-- UI theme preferences
-- Auto-save intervals
-- Backup retention settings
-
-## 🔍 Troubleshooting First Launch
-
-### "No Species Found"
-- Verify your project path is correct
-- Ensure `include/constants/species.h` exists and contains species definitions
-- Check that the file follows the expected format with `#define SPECIES_*` entries
-
-### "Empty Lists"
-- Confirm the expected data files exist in `armips/data/`
-- Check file permissions and read access
-- Verify file format matches HG Engine standards
-
-### "Installation Failed"
-- Ensure you have administrator privileges
-- Check that the certificate was installed correctly
-- Try the PowerShell installation script if available
-
-## 📚 Next Steps
-
-Now that you have HG Engine Editor set up, explore these sections:
-
-- **[User Interface Guide](User-Interface.md)** - Learn about all UI elements
-- **[Species Editing](Species-Editing.md)** - Master Pokemon data editing
-- **[Data Mapping](Data-Mapping.md)** - Understand file structures
-- **[FAQ](FAQ.md)** - Get answers to common questions
-
-## 🆘 Getting Help
-
-If you encounter issues:
-
-1. Check the **[Troubleshooting](Troubleshooting.md)** section
-2. Look through the **[FAQ](FAQ.md)**
-3. Include your crash logs (found in app LocalState) when reporting issues
-4. Provide your Windows version and HG Engine Editor version number
-
----
-
-**Happy ROM hacking!** 🎮
+- Empty lists or “No Species Found”: verify project path and required files; `include/constants/species.h` must have `#define SPECIES_*`
+- Install/packaging issues: ensure cert installed; use explicit Platform/RID when building
+- Crash logs: check LocalState (`last_crash.txt`, `first_chance.log`) when reporting issues
