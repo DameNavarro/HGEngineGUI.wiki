@@ -9,17 +9,17 @@
 
 ## Guides
 
-- **[Species Editing](Species-Editing.md)**
-- **[Trainer Editing](Trainer-Editing.md)**
-- **[Moves Editing](Move-Editing.md)**
+- **[Species Editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Species-Editing)**
+- **[Trainer Editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Trainer-Editing)**
+- **[Moves Editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Move-Editing)**
 - **[Encounters](https://github.com/DameNavarro/HGEngineGUI/wiki/Encounters)
 - **[Config](https://github.com/DameNavarro/HGEngineGUI/wiki/Config)**
 - **[Items](https://github.com/DameNavarro/HGEngineGUI/wiki/Items)**
 
 ## Technical
 
-- **[Data Mapping](Data-Mapping.md)**
-- **[Development](Development.md)**
+- **[Data Mapping](https://github.com/DameNavarro/HGEngineGUI/wiki/Data-Mapping)**
+- **[Development](https://github.com/DameNavarro/HGEngineGUI/wiki/Development)**
 
 ## Support
 
