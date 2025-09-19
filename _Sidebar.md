@@ -12,7 +12,7 @@
 - **[Species Editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Species-Editing)**
 - **[Trainer Editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Trainer-Editing)**
 - **[Moves Editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Move-Editing)**
-- **[Encounters](https://github.com/DameNavarro/HGEngineGUI/wiki/Encounters)
+- **[Encounters](https://github.com/DameNavarro/HGEngineGUI/wiki/Encounters)**
 - **[Config](https://github.com/DameNavarro/HGEngineGUI/wiki/Config)**
 - **[Items](https://github.com/DameNavarro/HGEngineGUI/wiki/Items)**
 
