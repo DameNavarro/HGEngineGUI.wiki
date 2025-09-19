@@ -1,4 +1,3 @@
-[text](url)
 # HG Engine Editor
 
 Modern Windows app for editing HG Engine projects. Fast, safe, and focused on real workflows.
@@ -22,7 +21,7 @@ Modern Windows app for editing HG Engine projects. Fast, safe, and focused on re
 
 ## 📚 Read next
 
-- [Getting started: (https://github.com/DameNavarro/HGEngineGUI/wiki/Getting-Started)]
+- [Getting started:](https://github.com/DameNavarro/HGEngineGUI/wiki/Getting-Started)
 - Interface tour: [https://github.com/DameNavarro/HGEngineGUI/wiki/User-Interface]
 - Species editing: [https://github.com/DameNavarro/HGEngineGUI/wiki/Species-Editing]
 - Trainer editing: [https://github.com/DameNavarro/HGEngineGUI/wiki/Trainer-Editing]
