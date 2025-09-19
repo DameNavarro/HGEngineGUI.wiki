@@ -8,6 +8,8 @@ Short answers to common questions.
   - Windows 10 2004+ (x86/x64/ARM64)
 - Do I need an HG Engine project?
   - Yes. Point the app at your project root (contains `armips/`, `data/`, `include/`).
+- What are the requirements?
+  - Windows 10 2004+, an HG Engine project; for building: VS 2022 + .NET 8
 - How do I install?
   - Use `install.bat` if provided, or install the `.msix` (see Getting-Started).
 
@@ -22,12 +24,17 @@ Short answers to common questions.
 - Where are crashes/logs?
   - App LocalState: `last_crash.txt`, `first_chance.log`.
 
-## Saving
+## Saving & safety
 
 - How do I save safely?
   - Click Preview → review diffs → Save. `.bak` backups are created automatically.
 - Can I undo?
   - Restore from `.bak` via your editor or version control; use the change log for recent edits.
+
+## Shortcuts & tips
+
+- `Ctrl+S` saves on editor pages
+- Use search filters on Species/Trainers lists and TM/Tutor tabs
 
 ## Troubleshooting
 
@@ -38,11 +45,12 @@ Short answers to common questions.
 - App slow?
   - Use local SSD, close heavy apps; large projects take longer to parse.
 
-## Updates and help
+## Updates & uninstall
 
-- How do I update?
-  - Install the new `.msix` (replaces existing) or rebuild from source.
-- Where to get help?
-  - GitHub Issues/Discussions. See Troubleshooting for common fixes.
-- Feature requests?
-  - Open an issue with use cases; community feedback welcome.
+- Update by installing the newer `.msix` over the existing install
+- Uninstall via Settings → Apps → HGEngineGUI → Uninstall
+
+## Getting help / bugs
+
+- File issues on GitHub with: Windows version, app version, steps to reproduce, logs
+- Check Troubleshooting and Discussions before filing
