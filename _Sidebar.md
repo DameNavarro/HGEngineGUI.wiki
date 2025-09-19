@@ -23,5 +23,5 @@
 
 ## Support
 
-- **[Troubleshooting](Troubleshooting.md)**
+- **[Troubleshooting](https://github.com/DameNavarro/HGEngineGUI/wiki/Troubleshooting)**
 - GitHub Issues / Discussions
