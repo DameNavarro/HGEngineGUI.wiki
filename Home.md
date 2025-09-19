@@ -1,86 +1,35 @@
-# HG Engine Editor Wiki
 
-Welcome to the comprehensive wiki for **HG Engine Editor** - a modern Windows application for editing Pokemon ROM data in HG Engine projects.
+# HG Engine Editor
 
-## 🚀 Project Overview
+Modern Windows app for editing HG Engine projects. Fast, safe, and focused on real workflows.
 
-HG Engine Editor is a sophisticated GUI editor designed specifically for the HG Engine project, which is a decompilation and enhancement of Pokemon HeartGold and SoulSilver games. This application provides Pokemon ROM hackers and developers with an intuitive, user-friendly interface for editing complex game data without manually modifying assembly files.
+## ✨ Highlights
 
-### Key Features
+- Project picker with live file watching (reload on external changes)
+- Preview/Save with automatic .bak backups
+- Species editor: Overview (stats, types, abilities, exp/catch, egg groups, friendship, growth), Hidden Ability, TM/HM, Tutor Moves; Level‑up/Evolutions/Egg Moves as read‑only summaries (with Preview/Save)
+- Trainers editor: Full party config (moves, IVs/EVs, items, nature, form, shiny lock, PP, nickname, flags)
+- Moves editor: Name/desc, split, type, power/acc/PP/priority, effect, target, flags
+- Encounters editor: Routes list, grass (time variants), water (surf, rock smash), fishing (old/good/super), rates and probabilities, sprites
+- Items editor: Prices; Mart Items addon for `armips/asm/custom/mart_items.s` (per‑shop sections and general table)
+- Config editor: Feature toggles (e.g., Fairy Type, Level Cap) -> `include/config.h`
+- Crash logs written to LocalState; `Ctrl+S` saves on editor pages
 
-- **🎯 Modern Windows UI**: Built with WinUI 3 for a native Windows 11/10 experience
-- **📁 Project Management**: Easy project folder selection with automatic file detection
-- **👁️ Live File Moni
-[Home.md](https://github.com/user-attachments/files/22435566/Home.md)
-toring**: Real-time detection of external file changes with reload prompts
-- **🔍 Comprehensive Pokemon Editor**: Complete species data editing including:
-  - Base stats, types, and abilities
-  - EV yields, catch rates, and experience data
-  - Pokédex information (classification, entries, height/weight)
-  - TM/HM and move tutor compatibility
-  - Evolution chains and egg moves
-- **👥 Trainer Editor**: Full trainer party management with detailed Pokemon configuration
-- **⚡ Safe Edit Workflow**: Preview/Save system with automatic backup creation
-- **🔧 Developer-Friendly**: Open-source with clear data mapping documentation
+## ✅ Requirements
 
-## 🎮 Supported Game Data
+- Windows 10 2004 (19041) or newer
+- An HG Engine project (with `armips/`, `data/`, `include/`)
 
-This application is designed to work with HG Engine projects and supports editing:
+## 📚 Read next
 
-- **649 Pokemon species** (Generation 1-5 + extras)
-- **Trainer data** with complex Pokemon configurations
-- **TM/HM compatibility** (92 technical machines + 8 hidden machines)
-- **Move tutor systems** with cost configurations
-- **Evolution data** with all evolution methods
-- **Egg move inheritance** and breeding mechanics
+- Getting started: [https://github.com/DameNavarro/HGEngineGUI/wiki/Getting-Started]
+- Interface tour: [https://github.com/DameNavarro/HGEngineGUI/wiki/User-Interface]
+- Species editing: [https://github.com/DameNavarro/HGEngineGUI/wiki/Species-Editing]
+- Trainer editing: [https://github.com/DameNavarro/HGEngineGUI/wiki/Trainer-Editing]
+- Moves editor: []
+- Data mapping: [https://github.com/DameNavarro/HGEngineGUI/wiki/Data-Mapping]
+- Troubleshooting: [https://github.com/DameNavarro/HGEngineGUI/wiki/Troubleshooting]
+- Development: [https://github.com/DameNavarro/HGEngineGUI/wiki/Development]
+- FAQ: [https://github.com/DameNavarro/HGEngineGUI/wiki/FAQ]
 
-## 🏗️ Architecture
 
-The application is built using modern technologies:
-
-- **Framework**: .NET 8 with WinUI 3
-- **MVVM Pattern**: CommunityToolkit.Mvvm for clean separation of concerns
-- **Data Parsing**: Custom regex-based parsers for assembly data files
-- **File Operations**: Safe read/write operations with backup preservation
-- **Cross-Platform**: Supports x86, x64, and ARM64 architectures
-
-## 📚 Documentation Sections
-
-- **[Getting Started](https://github.com/DameNavarro/HGEngineGUI/wiki/Getting-Started)** - Installation and initial setup
-- **[User Interface Guide](https://github.com/DameNavarro/HGEngineGUI/wiki/User-Interface)** - Complete UI walkthrough
-- **[Species Editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Species-Editing)** - Pokemon data modification
-- **[Trainer Editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Trainer-Editing)** - Trainer party management
-- **[Data Mapping](https://github.com/DameNavarro/HGEngineGUI/wiki/Data-Mapping)** - File structure and technical details
-- **[Troubleshooting](https://github.com/DameNavarro/HGEngineGUI/wiki/Troubleshooting)** - Common issues and solutions
-- **[Development](https://github.com/DameNavarro/HGEngineGUI/wiki/Development)** - Building from source
-- **[FAQ](https://github.com/DameNavarro/HGEngineGUI/wiki/FAQ)** - Frequently asked questions
-
-## 🔄 Workflow Integration
-
-HG Engine Editor integrates seamlessly into the HG Engine development workflow:
-
-1. **Project Setup**: Point to your HG Engine root folder
-2. **Data Loading**: Automatic parsing of assembly data files
-3. **Editing**: User-friendly forms for complex data structures
-4. **Preview**: Review changes before applying them
-5. **Backup**: Automatic `.bak` file creation for safety
-6. **Build**: Modified files ready for compilation
-
-## 📋 Requirements
-
-- **Operating System**: Windows 10 version 2004 (19041) or newer
-- **Runtime**: Windows App SDK Runtime (automatically handled via MSIX)
-- **Project**: Valid HG Engine project structure
-- **Storage**: Minimal disk space (application footprint ~50MB)
-
-## 🤝 Contributing
-
-This project welcomes contributions! Whether you're fixing bugs, adding features, or improving documentation, your help is appreciated. See the [Development](https://github.com/DameNavarro/HGEngineGUI/wiki/Development) section for setup instructions.
-
-## 📄 License
-
-HG Engine Editor is released under the MIT License, allowing free use, modification, and distribution for both personal and commercial purposes.
-
----
-
-*For questions or support, please open an issue on the project's GitHub repository.*
