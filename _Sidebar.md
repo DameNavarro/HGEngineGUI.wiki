@@ -12,8 +12,9 @@
 - **[Species Editing](Species-Editing.md)**
 - **[Trainer Editing](Trainer-Editing.md)**
 - **[Moves Editing](Move-Editing.md)**
-- **[Encounters, Items, Config]**
-  - See UI sections: Encounters, Items (Prices, Mart Items), Config
+- **[Encounters](https://github.com/DameNavarro/HGEngineGUI/wiki/Encounters)
+- **[Config](https://github.com/DameNavarro/HGEngineGUI/wiki/Config)**
+- **[Items](https://github.com/DameNavarro/HGEngineGUI/wiki/Items)**
 
 ## Technical
 
