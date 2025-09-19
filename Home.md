@@ -10,7 +10,9 @@ HG Engine Editor is a sophisticated GUI editor designed specifically for the HG 
 
 - **🎯 Modern Windows UI**: Built with WinUI 3 for a native Windows 11/10 experience
 - **📁 Project Management**: Easy project folder selection with automatic file detection
-- **👁️ Live File Monitoring**: Real-time detection of external file changes with reload prompts
+- **👁️ Live File Moni
+[Home.md](https://github.com/user-attachments/files/22435566/Home.md)
+toring**: Real-time detection of external file changes with reload prompts
 - **🔍 Comprehensive Pokemon Editor**: Complete species data editing including:
   - Base stats, types, and abilities
   - EV yields, catch rates, and experience data
@@ -44,14 +46,14 @@ The application is built using modern technologies:
 
 ## 📚 Documentation Sections
 
-- **[Getting Started](Getting-Started.md)** - Installation and initial setup
-- **[User Interface Guide](User-Interface.md)** - Complete UI walkthrough
-- **[Species Editing](Species-Editing.md)** - Pokemon data modification
-- **[Trainer Editing](Trainer-Editing.md)** - Trainer party management
-- **[Data Mapping](Data-Mapping.md)** - File structure and technical details
-- **[Troubleshooting](Troubleshooting.md)** - Common issues and solutions
-- **[Development](Development.md)** - Building from source
-- **[FAQ](FAQ.md)** - Frequently asked questions
+- **[Getting Started](https://github.com/DameNavarro/HGEngineGUI/wiki/Getting-Started)** - Installation and initial setup
+- **[User Interface Guide](https://github.com/DameNavarro/HGEngineGUI/wiki/User-Interface)** - Complete UI walkthrough
+- **[Species Editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Species-Editing)** - Pokemon data modification
+- **[Trainer Editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Trainer-Editing)** - Trainer party management
+- **[Data Mapping](https://github.com/DameNavarro/HGEngineGUI/wiki/Data-Mapping)** - File structure and technical details
+- **[Troubleshooting](https://github.com/DameNavarro/HGEngineGUI/wiki/Troubleshooting)** - Common issues and solutions
+- **[Development](https://github.com/DameNavarro/HGEngineGUI/wiki/Development)** - Building from source
+- **[FAQ](https://github.com/DameNavarro/HGEngineGUI/wiki/FAQ)** - Frequently asked questions
 
 ## 🔄 Workflow Integration
 
@@ -73,7 +75,7 @@ HG Engine Editor integrates seamlessly into the HG Engine development workflow:
 
 ## 🤝 Contributing
 
-This project welcomes contributions! Whether you're fixing bugs, adding features, or improving documentation, your help is appreciated. See the [Development](Development.md) section for setup instructions.
+This project welcomes contributions! Whether you're fixing bugs, adding features, or improving documentation, your help is appreciated. See the [Development](https://github.com/DameNavarro/HGEngineGUI/wiki/Development) section for setup instructions.
 
 ## 📄 License
 
