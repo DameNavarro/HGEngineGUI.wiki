@@ -21,14 +21,14 @@ Modern Windows app for editing HG Engine projects. Fast, safe, and focused on re
 
 ## 📚 Read next
 
-- [Getting started:](https://github.com/DameNavarro/HGEngineGUI/wiki/Getting-Started)
-- Interface tour: [https://github.com/DameNavarro/HGEngineGUI/wiki/User-Interface]
-- Species editing: [https://github.com/DameNavarro/HGEngineGUI/wiki/Species-Editing]
-- Trainer editing: [https://github.com/DameNavarro/HGEngineGUI/wiki/Trainer-Editing]
-- Moves editor: []
-- Data mapping: [https://github.com/DameNavarro/HGEngineGUI/wiki/Data-Mapping]
-- Troubleshooting: [https://github.com/DameNavarro/HGEngineGUI/wiki/Troubleshooting]
-- Development: [https://github.com/DameNavarro/HGEngineGUI/wiki/Development]
-- FAQ: [https://github.com/DameNavarro/HGEngineGUI/wiki/FAQ]
+- [Getting started](https://github.com/DameNavarro/HGEngineGUI/wiki/Getting-Started)
+- [Interface tour](https://github.com/DameNavarro/HGEngineGUI/wiki/User-Interface)
+- [Species editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Species-Editing)
+- [Trainer editing](https://github.com/DameNavarro/HGEngineGUI/wiki/Trainer-Editing)
+- [Moves editor]()
+- [Data mapping](https://github.com/DameNavarro/HGEngineGUI/wiki/Data-Mapping)
+- [Troubleshooting](https://github.com/DameNavarro/HGEngineGUI/wiki/Troubleshooting)
+- [Development](https://github.com/DameNavarro/HGEngineGUI/wiki/Development)
+- [FAQ](https://github.com/DameNavarro/HGEngineGUI/wiki/FAQ)
 
 
